@@ -64,3 +64,8 @@ Thumbs.db
 # Caches
 .pytest_cache/
 .streamlit/
+.env
+__pycache__/
+reports/
+ui_hierarchy.xml
+Testcases.xlsx

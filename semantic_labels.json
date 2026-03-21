@@ -1,0 +1,62 @@
+{
+    "events": {
+        "accessibility id": "Events",
+        "class": "android.view.View"
+    },
+    "events_filter_button": {
+        "accessibility id": "Events Filter Button",
+        "class": "android.widget.Button"
+    },
+    "events_search_button": {
+        "accessibility id": "Events Search Button",
+        "class": "android.widget.Button"
+    },
+    "add_event_button": {
+        "accessibility id": "Add Event Button",
+        "class": "android.widget.Button"
+    },
+    "event_1": {
+        "accessibility id": "Event 1",
+        "class": "android.view.View"
+    },
+    "event_2": {
+        "accessibility id": "Event 2",
+        "class": "android.view.View"
+    },
+    "event_3": {
+        "accessibility id": "Event 3",
+        "class": "android.view.View"
+    },
+    "event_4": {
+        "accessibility id": "Event 4",
+        "class": "android.view.View"
+    },
+    "event_5": {
+        "accessibility id": "Event 5",
+        "class": "android.view.View"
+    },
+    "event_6": {
+        "accessibility id": "Event 6",
+        "class": "android.view.View"
+    },
+    "event_7": {
+        "accessibility id": "Event 7",
+        "class": "android.view.View"
+    },
+    "quotes_button": {
+        "accessibility id": "Quotes Button",
+        "class": "android.widget.ImageView"
+    },
+    "my_events_button": {
+        "accessibility id": "My Events Button",
+        "class": "android.widget.ImageView"
+    },
+    "resources_button": {
+        "accessibility id": "Resources Button",
+        "class": "android.widget.ImageView"
+    },
+    "account_button": {
+        "accessibility id": "Account Button",
+        "class": "android.widget.ImageView"
+    }
+}

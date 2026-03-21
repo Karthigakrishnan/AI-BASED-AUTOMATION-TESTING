@@ -1,0 +1,225 @@
+{
+    "login_button": {
+        "resource-id": "com.aoljourney.teacher.app.dev:id/login_btn",
+        "accessibility id": "Login Button",
+        "xpath": "//android.widget.Button[@text='Login']"
+    },
+    "username_field": {
+        "resource-id": "com.aoljourney.teacher.app.dev:id/username",
+        "accessibility id": "Username Input",
+        "xpath": "//android.widget.EditText[contains(@resource-id, 'username')]"
+    },
+    "password_field": {
+        "resource-id": "com.aoljourney.teacher.app.dev:id/password",
+        "accessibility id": "Password Input",
+        "xpath": "//android.widget.EditText[contains(@resource-id, 'password')]"
+    },
+    "back_button": {
+        "accessibility id": "Back Button",
+        "class": "android.widget.Button"
+    },
+    "add_event_button": {
+        "accessibility id": "Add Event Button",
+        "class": "android.widget.Button"
+    },
+    "add_teacher_button": {
+        "accessibility id": "Add Teacher Button",
+        "class": "android.widget.Button"
+    },
+    "add_organizer_button": {
+        "accessibility id": "Add Organizer Button",
+        "class": "android.widget.Button"
+    },
+    "add_point_of_contact_button": {
+        "accessibility id": "Add Point of contact Button",
+        "class": "android.widget.Button"
+    },
+    "add_notifications_button": {
+        "accessibility id": "Add Notifications Button",
+        "class": "android.widget.Button"
+    },
+    "new_course": {
+        "accessibility id": "Create New Course Button",
+        "class": "android.widget.ImageView"
+    },
+    "save_button": {
+        "accessibility id": "Save Button",
+        "class": "android.widget.Button"
+    },
+    "timezone_search": {
+        "uiAutomator": "new UiSelector().className(\"android.widget.EditText\").instance(1)",
+        "xpath": "//android.widget.EditText[2]",
+        "class": "android.widget.EditText"
+    },
+    "Timezone *": {
+        "accessibility id": "TimeZone 2",
+        "uiAutomator": "new UiSelector().description(\"TimeZone 2\")",
+        "xpath": "//android.view.View[@content-desc='TimeZone 2']",
+        "class": "android.view.View"
+    },
+    "timezone_select_dropdown": {
+        "accessibility id": "Timezone Select Dropdown",
+        "class": "android.view.View"
+    },
+    "date_&_time_*": {
+        "accessibility id": "Date & Time *",
+        "class": "android.view.View"
+    },
+    "event_date_field_1": {
+        "accessibility id": "Event Date Field 1",
+        "class": "android.widget.Button"
+    },
+    "event_time_field_1": {
+        "accessibility id": "Event Time Field 1",
+        "class": "android.widget.Button"
+    },
+    "location_&_capacity": {
+        "accessibility id": "Location & Capacity",
+        "class": "android.view.View"
+    },
+    "location_*": {
+        "accessibility id": "Location *",
+        "class": "android.view.View"
+    },
+    "location_select_dropdown": {
+        "accessibility id": "Location Select Dropdown",
+        "class": "android.view.View"
+    },
+    "location_search": {
+        "uiAutomator": "new UiSelector().className(\"android.widget.EditText\").instance(1)",
+        "xpath": "//android.widget.EditText[2]",
+        "class": "android.widget.EditText"
+    },
+    "add_address": {
+        "accessibility id": "Add Address",
+        "class": "android.view.View"
+    },
+    "max_capacity_*": {
+        "accessibility id": "Max Capacity *",
+        "class": "android.view.View"
+    },
+    "max_capacity_input_info_tooltip": {
+        "accessibility id": "Max Capacity Input Info Tooltip",
+        "class": "android.widget.Button"
+    },
+    "administrative_info": {
+        "accessibility id": "Administrative Info",
+        "class": "android.view.View"
+    },
+    "aol_center_*": {
+        "accessibility id": "AOL Center *",
+        "class": "android.view.View"
+    },
+    "aol_center_select_dropdown": {
+        "accessibility id": "AOL Center Select Dropdown",
+        "class": "android.view.View"
+    },
+    "center_coral_tower": {
+        "uiAutomator": "new UiSelector().descriptionContains(\"Coral\")",
+        "xpath": "//*[contains(@content-desc, 'Coral')]",
+        "class": "android.view.View"
+    },
+    "aol_center_1": {
+        "accessibility id": "AOL Center 1",
+        "uiAutomator": "new UiSelector().description(\"AOL Center 1\")",
+        "xpath": "//android.widget.Button[@content-desc='AOL Center 1']",
+        "class": "android.widget.Button"
+    },
+    "online_option": {
+        "accessibility id": "Online Button",
+        "class": "android.widget.ImageView"
+    },
+    "search_bar": {
+        "uiAutomator": "new UiSelector().className(\"android.widget.EditText\").instance(1)",
+        "class": "android.widget.EditText"
+    },
+    "teacher_search": {
+        "uiAutomator": "new UiSelector().className(\"android.widget.EditText\")",
+        "class": "android.widget.EditText"
+    },
+    "Search_product": {
+        "uiAutomator": "new UiSelector().className(\"android.widget.EditText\").instance(1)",
+        "class": "android.widget.EditText"
+    },
+    "Search Field": {
+        "uiAutomator": "new UiSelector().className(\"android.widget.EditText\").instance(1)",
+        "class": "android.widget.EditText"
+    },
+    "product_search": {
+        "uiAutomator": "new UiSelector().className(\"android.widget.EditText\").instance(1)",
+        "class": "android.widget.EditText"
+    },
+    "A5": {
+        "accessibility id": "A5",
+        "xpath": "//*[@text='A5' or @content-desc='A5'] | //*[contains(@text, 'A5') or contains(@content-desc, 'A5')]",
+        "class": "android.view.View"
+    },
+    "private_event_checkbox": {
+        "accessibility id": "Private Event Checkbox",
+        "class": "android.view.View"
+    },
+    "product_dropdown": {
+        "accessibility id": "Program Select Dropdown",
+        "class": "android.view.View"
+    },
+    "poc_dropdown": {
+        "accessibility id": "Add Point of contact Button",
+        "uiAutomator": "new UiSelector().description(\"Add Point of contact Button\")",
+        "xpath": "//android.widget.Button[@content-desc='Add Point of contact Button']",
+        "class": "android.widget.Button"
+    },
+    "New Course": {
+        "accessibility id": "Create New Course Button",
+        "class": "android.widget.ImageView"
+    },
+    "Continue Button": {
+        "accessibility id": "Continue Button",
+        "class": "android.widget.Button"
+    },
+    "create_button": {
+        "accessibility id": "Save Button",
+        "uiAutomator": "new UiSelector().description(\"Save Button\")",
+        "xpath": "//android.widget.Button[@content-desc='Save Button']",
+        "class": "android.widget.Button"
+    },
+    "teacher_ac91": {
+        "accessibility id": "teacher 1",
+        "uiAutomator": "new UiSelector().description(\"teacher 1\")",
+        "xpath": "//android.widget.Button[@content-desc='teacher 1']",
+        "class": "android.widget.Button"
+    },
+    "Done Button": {
+        "accessibility id": "Done Button",
+        "class": "android.widget.Button"
+    },
+    "Product 1": {
+        "accessibility id": "Product 1",
+        "class": "android.view.View"
+    },
+    "poc_teacher_ac91": {
+        "accessibility id": "teacher 1",
+        "uiAutomator": "new UiSelector().description(\"teacher 1\")",
+        "xpath": "//android.widget.Button[@content-desc='teacher 1']",
+        "class": "android.widget.Button"
+    },
+    "date_march_12": {
+        "xpath": "//*[(contains(@content-desc, '31') or @text='31') and not(contains(@content-desc, 'Select'))]",
+        "class": "android.view.View"
+    },
+    "date_march_31": {
+        "xpath": "//*[(contains(@content-desc, '31') or @text='31') and not(contains(@content-desc, 'Select'))]",
+        "class": "android.view.View"
+    },
+    "date_mar_31": {
+        "xpath": "//*[(contains(@content-desc, '31') or @text='31') and not(contains(@content-desc, 'Select'))]",
+        "class": "android.view.View"
+    },
+    "year_2026": {
+        "accessibility id": "Select year\nMarch 2026",
+        "class": "android.widget.Button"
+    },
+    "OK": {
+        "accessibility id": "OK",
+        "class": "android.widget.Button"
+    }
+}

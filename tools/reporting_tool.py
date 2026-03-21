@@ -9,20 +9,24 @@ class ReportingTool:
         self.history = []
 
     def execute(self, data):
-        test_id = data.get("test_id")
-        step = data.get("step")
+        test_id = data.get("test_id", "")
+        step = data.get("step", "")
+        action = data.get("action", "")
+        element = data.get("element", "")
         result = data.get("result", "fail")
-        scenario = data.get("scenario", "N/A")
-        screenshot = data.get("screenshot")
+        scenario = data.get("scenario", f"Step {step} - {action} on {element}")
+        expected = data.get("expected_result", "N/A")
+        actual = data.get("validation_reason", "Action complete")
         timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
         entry = {
-            "test_id": test_id,
-            "scenario": scenario,
-            "step": step,
-            "status": result,
-            "screenshot": screenshot,
-            "timestamp": timestamp
+            "Test_ID": test_id,
+            "Scenario": scenario,
+            "Step": step,
+            "Expected_Output": expected,
+            "Actual_Output": actual,
+            "Status": result,
+            "Timestamp": timestamp
         }
         self.history.append(entry)
 
